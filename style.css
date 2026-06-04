@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn',sans-serif;
+}
+
+body{
+    background:
+    radial-gradient(circle at top left,#dff3f7 0%,#ffffff 45%),
+    radial-gradient(circle at bottom right,#e6f7fa 0%,#ffffff 40%);
+    min-height:100vh;
+    padding:25px 15px;
+}
+
+.container{
+    max-width:750px;
+    margin:auto;
+}
+
+.card{
+    background:#ffffff;
+    border-radius:40px;
+    padding:35px 25px;
+    box-shadow:0 15px 45px rgba(0,0,0,.08);
+    position:relative;
+    overflow:hidden;
+}
+
+/* موج‌های تزئینی مشابه طرح اول */
+.card::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(126,199,212,.15);
+}
+
+.card::after{
+    content:"";
+    position:absolute;
+    bottom:-140px;
+    right:-140px;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(126,199,212,.12);
+}
+
+.photo-box{
+    width:320px;
+    max-width:100%;
+    margin:auto;
+    border-radius:22px;
+    overflow:hidden;
+    border:4px solid #6ebdcc;
+    background:#fff;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+    position:relative;
+    z-index:2;
+}
+
+.photo-box img{
+    width:100%;
+    display:block;
+}
+
+h1{
+    text-align:center;
+    margin-top:28px;
+    color:#083b66;
+    font-size:54px;
+    font-weight:700;
+    position:relative;
+    z-index:2;
+}
+
+.divider{
+    width:90px;
+    height:5px;
+    background:#6ebdcc;
+    margin:18px auto;
+    border-radius:50px;
+    position:relative;
+    z-index:2;
+}
+
+.job{
+    text-align:center;
+    color:#27566e;
+    font-size:24px;
+    line-height:2;
+    margin-bottom:35px;
+    position:relative;
+    z-index:2;
+}
+
+.item{
+    display:block;
+    text-decoration:none;
+    color:#222;
+    background:#fff;
+    padding:22px 25px;
+    border-radius:22px;
+    margin-bottom:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    transition:.3s;
+    position:relative;
+    z-index:2;
+}
+
+.item:hover{
+    transform:translateY(-4px);
+}
+
+.item span{
+    display:block;
+    color:#4f8194;
+    font-size:15px;
+    margin-bottom:8px;
+}
+
+.item strong{
+    font-size:28px;
+    font-weight:600;
+}
+
+.footer{
+    text-align:center;
+    margin-top:25px;
+    padding-top:15px;
+    color:#4f8194;
+    font-size:20px;
+    position:relative;
+    z-index:2;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:42px;
+    }
+
+    .job{
+        font-size:20px;
+    }
+
+    .item strong{
+        font-size:22px;
+    }
+
+    .card{
+        padding:25px 18px;
+    }
+}
